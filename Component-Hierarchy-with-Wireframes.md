@@ -1,1 +1,1 @@
-React Component Hierarchy with Wireframes
+React Component Hierarchy with Wireframes![](https://github.com/malaguna825/Christagram/blob/master/images_for_wiki/Search%20User.png?raw=true)
