@@ -44,3 +44,17 @@
 | created_at  | datetime  | not null |
 | updated_at  | datetime  | not null |
 * index_likes on post_id and user_id, unique: true
+
+## Posts
+
+| column name        | data type | detail   |
+|--------------------|-----------|----------|
+| body               | text      |          |
+| user_id            | integer   | not null |
+| created_at         | datetime  | not null |
+| updated_at         | datetime  | not null |
+| image_file_name    | string    |          |
+| image_content_type | string    |          |
+| image_file_size    | integer   |          |
+| image_updated_at   | datetime  |          |
+* index_posts on post_id 
