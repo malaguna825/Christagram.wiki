@@ -4,7 +4,7 @@ Welcome to the Christagram wiki!
 
 * [MVP List](https://github.com/malaguna825/Christagram/wiki/MVP-list)
 
-* [Component Hierarchy with Wireframes](https://github.com/malaguna825/Christagram.wiki.git)
+* [Component Hierarchy with Wireframes](https://github.com/malaguna825/Christagram/wiki/Component-Hierarchy-with-Wireframes)
 
 * [Routes](https://github.com/malaguna825/Christagram.wiki.git)
 
