@@ -23,3 +23,12 @@
 | body        | text      | not null          |
 | created_at  | datetime  | not null          |
 | updated_at  | datetime  | not null          |
+
+## Follows
+
+| column name | data type | details  |
+|-------------|-----------|----------|
+| followee_id | integer   | not null |
+| follower_id | integer   | not null |
+| created_at  | datetime  | not null |
+| updated_at  | datetime  | not null |
