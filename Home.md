@@ -10,4 +10,4 @@ Welcome to the Christagram wiki!
 
 * [Sample State](https://github.com/malaguna825/Christagram/wiki/Sample-State)
 
-* [Schema](https://github.com/malaguna825/Christagram.wiki.git)
+* [Schema](https://github.com/malaguna825/Christagram/wiki/Schema)
