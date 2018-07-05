@@ -23,6 +23,7 @@
 | body        | text      | not null          |
 | created_at  | datetime  | not null          |
 | updated_at  | datetime  | not null          |
+* index_comments on post_id
 
 ## Follows
 
@@ -32,3 +33,4 @@
 | follower_id | integer   | not null |
 | created_at  | datetime  | not null |
 | updated_at  | datetime  | not null |
+* index_follows on followee_id and follower_id, unique: true
