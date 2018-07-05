@@ -34,3 +34,13 @@
 | created_at  | datetime  | not null |
 | updated_at  | datetime  | not null |
 * index_follows on followee_id and follower_id, unique: true
+
+## Likes
+
+| column name | data type | details  |
+|-------------|-----------|----------|
+| user_id     | integer   | not null |
+| post_id     | integer   | not null |
+| created_at  | datetime  | not null |
+| updated_at  | datetime  | not null |
+* index_likes on post_id and user_id, unique: true
