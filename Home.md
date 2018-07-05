@@ -8,6 +8,6 @@ Welcome to the Christagram wiki!
 
 * [Routes](https://github.com/malaguna825/Christagram.wiki.git)
 
-* [Sample State](https://github.com/malaguna825/Christagram.wiki.git)
+* [Sample State](https://github.com/malaguna825/Christagram/wiki/Sample-State)
 
 * [Schema](https://github.com/malaguna825/Christagram.wiki.git)
