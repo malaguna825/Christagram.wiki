@@ -6,7 +6,7 @@ Welcome to the Christagram wiki!
 
 * [Component Hierarchy with Wireframes](https://github.com/malaguna825/Christagram/wiki/Component-Hierarchy-with-Wireframes)
 
-* [Routes](https://github.com/malaguna825/Christagram.wiki.git)
+* [Routes](https://github.com/malaguna825/Christagram/wiki/Routes)
 
 * [Sample State](https://github.com/malaguna825/Christagram/wiki/Sample-State)
 
