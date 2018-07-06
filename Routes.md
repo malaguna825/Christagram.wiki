@@ -6,10 +6,10 @@ GET / StaticPagesController#root
 
 # API Endpoints
 ## session
-POST /api/session - log in
-DELETE /api/session - log out
+* POST /api/session - log in
+* DELETE /api/session - log out
 ## users
-# * follows
+* follows
 * * POST /api/users/:id/follows - current user follows a user
 * * DELETE /api/users/:id/follows/:id - current user unfollows a user
 * GET /api/users - returns the user information of posts feed and for the User Search feature
@@ -17,7 +17,7 @@ DELETE /api/session - log out
 * GET /api/users/:id - user profile page
 
 ## posts
-# * likes
+* likes
 * * POST /api/posts/:id/likes - current user likes a post
 * * DELETE /api/posts/:id/likes/:id - current user unlikes a post
 * GET /api/posts - returns relevant posts
