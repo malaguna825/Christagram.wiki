@@ -4,8 +4,8 @@
     posts: {
       1: {
         id: 1,
-        body: "this is not a dance",
-        user_id: 11,
+        body: "its so nice out today",
+        user_id: 5,
         image_url: 'sample.com',
         likes: [55,96,12,44],
         // current_user_likes allows us to know whether to post or delete a user's like!
@@ -13,8 +13,8 @@
       },
       2: {
         id: 2,
-        body: "bluebirds also like blue potatoes",
-        user_id: 25,
+        body: "I love fullstack project",
+        user_id: 55,
         image_url: 'sample.com',
         likes: [155,706,12,44],
         current_user_likes: true
@@ -31,26 +31,26 @@
     users: {
       11: {
         id: 11,
-        username: "blue_macaw",
-        bio: "hit me up, tried to link but i'm not a bio",
+        username: "malaguna",
+        bio: "little girl in a big city",
         img_url: "https://sample.jpg"
       }
       23: {
-        id: 23,
-        username: "blue_parakeet",
-        bio: "hit me up, tried to link but i'm not a bio",
+        id: 13,
+        username: "black_panther",
+        bio: "little girl in a big city",
         img_url: "https://sample.jpg"
       },
       25: {
-        id: 25,
-        username: "blue_toucan",
-        bio: "hit me up, tried to link but i'm not a bio",
+        id: 87,
+        username: "touch_down_123",
+        bio: "little girl in a big city",
         img_url: "https://sample.jpg"
       },
       57: {
-        id: 57,
-        username: "blue_hawk",
-        bio: "hit me up, tried to link but i'm not a bio",
+        id: 66,
+        username: "tide_blue",
+        bio: "little girl in a big city",
         img_url: "https://sample.jpg"
       }
     }
