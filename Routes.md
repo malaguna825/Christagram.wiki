@@ -1,7 +1,17 @@
-# Routes
+# Christagram Routes
+
+
+# Frontend Routes
+* /login - user login
+* /signup - new user sign up
+* /feed - user feed, homepage
+* /users/:userId - user profile
+* /users/:userId/edit - update user profile
+* /posts/new - create a post
+* /posts/:postId - show individual post
+* /posts/:postId/edit - update a post
 
 # HTML
-
 GET / StaticPagesController#root
 
 # API Endpoints
@@ -29,13 +39,3 @@ GET / StaticPagesController#root
 # comments
 * POST /api/posts/:post_id/comments - comment on a post
 * DELETE /api/comments/:comment_id - delete a comment
-
-# Frontend Routes
-/login
-/signup
-/feed - user feed, homepage
-/users/:userId - user profile
-/users/:userId/edit - update user profile
-/posts/new - create a post
-/posts/:postId - show individual post
-/posts/:postId/edit - update a post
